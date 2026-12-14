@@ -37,3 +37,9 @@ On the demo green (seed `184`), the first ball stops 4.62 m from the cup and the
 - Make a trick-shot green with a wall that the ball can bank off on its way to the cup.
 
 Look for a [good first issue](https://github.com/JuliaPlay/PuttSolver.jl/labels/good%20first%20issue) to get started.
+
+## Where to go next
+
+- [SciMLSensitivity.jl](https://github.com/SciML/SciMLSensitivity.jl) differentiates through ODE solves with many parameters, where forward-mode ForwardDiff gets slow.
+- [Enzyme.jl](https://github.com/EnzymeAD/Enzyme.jl) does reverse-mode differentiation of ordinary Julia code.
+- [OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) has many more solvers than Tsit5, including ones for stiff problems.
